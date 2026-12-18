@@ -1,33 +1,13 @@
-## Hi there, I'm Rio :wave:
+### Hi there, I'm Rio :wave:
 
-I am an electrical engineering graduate, passionate in software engineering :computer:
+I am an electrical engineering graduate turned frontend-focused full-stack developer, passionate in software engineering :computer:
 
-### 🌱 I’m currently learning on:
-- Full-stack development, mainly focused on [Next.js](https://nextjs.org/) :book:
+#### 🌱 I’m currently working on:
+- [Ruang](https://ruangflow.com), a task management app I'm designing and building solo (early beta) :rocket:
 
-### 🔭 And currently working on:
-- A personal project for managing digital notes (work in progress) :rocket:
+#### 🔭 And previously worked on:
+- GIS asset maintenance, construction monitoring, and audit systems with Next.js, React, and TypeScript :book:
 
-<!--
-### :arrow_upper_right: Some stats
-![Rio's GitHub stats](https://github-readme-stats.vercel.app/api?username=dwisatriow&hide=stars,prs&show_icons=true&theme=tokyonight)
--->
-
-### 📫 How to reach me:
-- Instagram: @dwisatriow
-- Telegram: @dwisatriow
-
-<!--
-**dwisatriow/dwisatriow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 How to reach me:
+- LinkedIn: https://www.linkedin.com/in/dwisatriow
+- Website: https://dwisatriow.github.io
